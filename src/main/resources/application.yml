@@ -16,6 +16,9 @@ spring:
       properties:
         spring.json.trusted.packages: "*"
       auto-offset-reset: earliest
+  threads:
+    virtual:
+      enabled: true
 
 management:
   endpoints:
